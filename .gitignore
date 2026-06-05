@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local input images and generated output
+input/*
+!input/.gitkeep
+Output/*
+!Output/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
